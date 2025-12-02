@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fast Dim Bounce Icon</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+  }
+
+  .icon {
+    width: 100px;
+    height: 100px;
+    animation: dimBounceFast 0.8s ease-in-out infinite; /* faster bounce */
+  }
+
+  @keyframes dimBounceFast {
+    0%, 100% {
+      opacity: 0.6;
+      transform: scale(0.95);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+  }
+</style>
+</head>
+<body>
+
+<img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub Icon" class="icon">
+
+</body>
+</html>
